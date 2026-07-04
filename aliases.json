@@ -1,0 +1,1685 @@
+{
+ "_readme": "Reference mirror of the data pools embedded in script.js. The app never fetches this file (so file:// works); it exists for tooling, auditing, and customization. If you edit pools here, copy the changes into the DATA object in script.js.",
+ "pools": {
+  "firstMale": [
+   "James",
+   "Michael",
+   "David",
+   "Daniel",
+   "Marcus",
+   "Anthony",
+   "Brian",
+   "Kevin",
+   "Eric",
+   "Jason",
+   "Derek",
+   "Trevor",
+   "Malik",
+   "Andre",
+   "Victor",
+   "Adrian",
+   "Caleb",
+   "Elliot",
+   "Grant",
+   "Harvey",
+   "Isaac",
+   "Jonah",
+   "Kyle",
+   "Lance",
+   "Miles",
+   "Nathan",
+   "Owen",
+   "Preston",
+   "Quentin",
+   "Russell",
+   "Spencer",
+   "Theo",
+   "Vince",
+   "Wesley",
+   "Xavier",
+   "Zane",
+   "Alan",
+   "Bennett",
+   "Carl",
+   "Dexter",
+   "Emmett",
+   "Felix",
+   "Gordon",
+   "Hugo",
+   "Ivan",
+   "Julian",
+   "Kenneth",
+   "Leon",
+   "Martin",
+   "Nolan",
+   "Oscar",
+   "Patrick",
+   "Reuben",
+   "Silas",
+   "Tobias",
+   "Warren",
+   "Abel",
+   "Bruce",
+   "Clifford",
+   "Dominic",
+   "Edgar",
+   "Franklin",
+   "Gerald",
+   "Harold",
+   "Irving",
+   "Jerome",
+   "Keith",
+   "Lawrence",
+   "Maurice",
+   "Norman",
+   "Otis",
+   "Percy",
+   "Raymond",
+   "Stanley",
+   "Terrence",
+   "Vernon",
+   "Wallace",
+   "Aaron",
+   "Blake",
+   "Cole",
+   "Dean",
+   "Evan",
+   "Finn",
+   "Gavin",
+   "Heath",
+   "Ian",
+   "Jared",
+   "Kurt",
+   "Logan",
+   "Mason",
+   "Neil",
+   "Omar",
+   "Paul",
+   "Reid",
+   "Seth",
+   "Troy",
+   "Wade",
+   "Yusuf",
+   "Clark",
+   "Duane",
+   "Everett"
+  ],
+  "firstFemale": [
+   "Sarah",
+   "Emily",
+   "Jessica",
+   "Amanda",
+   "Rachel",
+   "Nicole",
+   "Laura",
+   "Megan",
+   "Brooke",
+   "Danielle",
+   "Vanessa",
+   "Tessa",
+   "Maya",
+   "Alicia",
+   "Bianca",
+   "Camille",
+   "Daphne",
+   "Elena",
+   "Fiona",
+   "Gabrielle",
+   "Harper",
+   "Iris",
+   "Jasmine",
+   "Kendra",
+   "Lydia",
+   "Miranda",
+   "Naomi",
+   "Olivia",
+   "Paige",
+   "Quinn",
+   "Rosa",
+   "Sabrina",
+   "Talia",
+   "Uma",
+   "Valerie",
+   "Willa",
+   "Yvonne",
+   "Zoe",
+   "Adele",
+   "Bridget",
+   "Celeste",
+   "Diana",
+   "Eleanor",
+   "Faith",
+   "Gloria",
+   "Hazel",
+   "Ingrid",
+   "Josephine",
+   "Katherine",
+   "Lorraine",
+   "Margaret",
+   "Nadine",
+   "Opal",
+   "Pearl",
+   "Regina",
+   "Sylvia",
+   "Thelma",
+   "Vera",
+   "Wanda",
+   "Audrey",
+   "Bonnie",
+   "Carmen",
+   "Dolores",
+   "Edith",
+   "Frances",
+   "Gwen",
+   "Helen",
+   "Irene",
+   "Joan",
+   "Kay",
+   "Lucille",
+   "Mabel",
+   "Nora",
+   "Phyllis",
+   "Ruth",
+   "Stella",
+   "Vivian",
+   "Amber",
+   "Brianna",
+   "Chloe",
+   "Delia",
+   "Erin",
+   "Faye",
+   "Gina",
+   "Holly",
+   "Ivy",
+   "Jenna",
+   "Kara",
+   "Lena",
+   "Mia",
+   "Nina",
+   "Piper",
+   "Rhea",
+   "Sienna",
+   "Tara",
+   "Una",
+   "Violet",
+   "Wren",
+   "Yara",
+   "Cora",
+   "Dana"
+  ],
+  "middleMale": [
+   "Lee",
+   "Ray",
+   "James",
+   "Allen",
+   "Wayne",
+   "Dean",
+   "Scott",
+   "Paul",
+   "Grant",
+   "Cole",
+   "Reid",
+   "Blake",
+   "Chase",
+   "Drew",
+   "Eugene",
+   "Francis",
+   "Glenn",
+   "Howard",
+   "Jude",
+   "Kent",
+   "Lane",
+   "Neal",
+   "Pierce",
+   "Quinn",
+   "Ross",
+   "Shane",
+   "Todd",
+   "Vaughn",
+   "Ward",
+   "Xavier",
+   "Arthur",
+   "Bernard",
+   "Curtis",
+   "Douglas",
+   "Edwin",
+   "Floyd",
+   "George",
+   "Henry",
+   "Irving",
+   "Joseph",
+   "Kenneth",
+   "Lewis",
+   "Mitchell",
+   "Nathaniel",
+   "Oliver",
+   "Preston",
+   "Randall",
+   "Samuel",
+   "Thomas",
+   "Vincent"
+  ],
+  "middleFemale": [
+   "Anne",
+   "Marie",
+   "Rose",
+   "Jane",
+   "Grace",
+   "Claire",
+   "Mae",
+   "Lynn",
+   "Beth",
+   "Dawn",
+   "Eve",
+   "Faye",
+   "Gail",
+   "Hope",
+   "Ivy",
+   "Joy",
+   "Kate",
+   "Lea",
+   "Michelle",
+   "Nicole",
+   "Paige",
+   "Quinn",
+   "Rae",
+   "Sky",
+   "Tess",
+   "Vale",
+   "Wren",
+   "Elaine",
+   "Bernice",
+   "Camille",
+   "Denise",
+   "Estelle",
+   "Florence",
+   "Georgia",
+   "Harriet",
+   "Irene",
+   "Juliet",
+   "Kathleen",
+   "Louise",
+   "Madeline",
+   "Noelle",
+   "Ophelia",
+   "Patricia",
+   "Renee",
+   "Simone",
+   "Therese",
+   "Victoria",
+   "Willow",
+   "Yvette",
+   "Celine"
+  ],
+  "last": [
+   "Carter",
+   "Brooks",
+   "Hayes",
+   "Sullivan",
+   "Bennett",
+   "Coleman",
+   "Reyes",
+   "Foster",
+   "Griffin",
+   "Hawkins",
+   "Jennings",
+   "Lawson",
+   "Mercer",
+   "Nolan",
+   "Osborne",
+   "Prescott",
+   "Quigley",
+   "Ramsey",
+   "Sheffield",
+   "Thornton",
+   "Underwood",
+   "Vance",
+   "Whitfield",
+   "Yates",
+   "Ashford",
+   "Barlow",
+   "Callahan",
+   "Delgado",
+   "Emerson",
+   "Fleming",
+   "Galloway",
+   "Harrington",
+   "Ingram",
+   "Jacobs",
+   "Kendall",
+   "Lockhart",
+   "Monroe",
+   "Norwood",
+   "Overton",
+   "Pemberton",
+   "Quintana",
+   "Rockwell",
+   "Stanton",
+   "Tillman",
+   "Vaughn",
+   "Wexley",
+   "Abernathy",
+   "Bradshaw",
+   "Crawford",
+   "Donovan",
+   "Ellsworth",
+   "Fairbanks",
+   "Granger",
+   "Holloway",
+   "Irwin",
+   "Jefferson",
+   "Kirkland",
+   "Langley",
+   "Mansfield",
+   "Nightingale",
+   "Oakley",
+   "Pennington",
+   "Radcliffe",
+   "Sinclair",
+   "Templeton",
+   "Vanderberg",
+   "Waverly",
+   "Youngblood",
+   "Ainsley",
+   "Blackwood",
+   "Colby",
+   "Drummond",
+   "Easton",
+   "Falkner",
+   "Goodwin",
+   "Hutchins",
+   "Iverson",
+   "Kessler",
+   "Landry",
+   "Marlowe",
+   "Newhall",
+   "Ormsby",
+   "Pritchard",
+   "Rutherford",
+   "Seabrook",
+   "Thatcher",
+   "Vickers",
+   "Winslow",
+   "Archer",
+   "Bowman",
+   "Chandler",
+   "Draper",
+   "Fletcher",
+   "Gardner",
+   "Harper",
+   "Mason",
+   "Porter",
+   "Sawyer",
+   "Turner",
+   "Weaver"
+  ],
+  "occupations": [
+   [
+    "Elementary School Teacher",
+    "Education"
+   ],
+   [
+    "High School Teacher",
+    "Education"
+   ],
+   [
+    "Librarian",
+    "Education"
+   ],
+   [
+    "Tutor",
+    "Education"
+   ],
+   [
+    "Registered Nurse",
+    "Healthcare"
+   ],
+   [
+    "Physical Therapist",
+    "Healthcare"
+   ],
+   [
+    "Dental Hygienist",
+    "Healthcare"
+   ],
+   [
+    "Pharmacist",
+    "Healthcare"
+   ],
+   [
+    "Paramedic",
+    "Healthcare"
+   ],
+   [
+    "Veterinary Technician",
+    "Healthcare"
+   ],
+   [
+    "Electrician",
+    "Skilled Trades"
+   ],
+   [
+    "Plumber",
+    "Skilled Trades"
+   ],
+   [
+    "Carpenter",
+    "Skilled Trades"
+   ],
+   [
+    "Welder",
+    "Skilled Trades"
+   ],
+   [
+    "HVAC Technician",
+    "Skilled Trades"
+   ],
+   [
+    "Auto Mechanic",
+    "Skilled Trades"
+   ],
+   [
+    "Machinist",
+    "Skilled Trades"
+   ],
+   [
+    "Graphic Designer",
+    "Creative"
+   ],
+   [
+    "Photographer",
+    "Creative"
+   ],
+   [
+    "Illustrator",
+    "Creative"
+   ],
+   [
+    "Interior Designer",
+    "Creative"
+   ],
+   [
+    "Florist",
+    "Creative"
+   ],
+   [
+    "Musician",
+    "Creative"
+   ],
+   [
+    "Potter",
+    "Creative"
+   ],
+   [
+    "Software Developer",
+    "Technology"
+   ],
+   [
+    "IT Support Specialist",
+    "Technology"
+   ],
+   [
+    "Network Administrator",
+    "Technology"
+   ],
+   [
+    "Data Analyst",
+    "Technology"
+   ],
+   [
+    "Web Designer",
+    "Technology"
+   ],
+   [
+    "Accountant",
+    "Finance"
+   ],
+   [
+    "Bookkeeper",
+    "Finance"
+   ],
+   [
+    "Bank Teller",
+    "Finance"
+   ],
+   [
+    "Insurance Adjuster",
+    "Finance"
+   ],
+   [
+    "Chef",
+    "Food Service"
+   ],
+   [
+    "Baker",
+    "Food Service"
+   ],
+   [
+    "Barista",
+    "Food Service"
+   ],
+   [
+    "Restaurant Manager",
+    "Food Service"
+   ],
+   [
+    "Butcher",
+    "Food Service"
+   ],
+   [
+    "Park Ranger",
+    "Outdoors"
+   ],
+   [
+    "Landscaper",
+    "Outdoors"
+   ],
+   [
+    "Arborist",
+    "Outdoors"
+   ],
+   [
+    "Farmer",
+    "Outdoors"
+   ],
+   [
+    "Fishing Guide",
+    "Outdoors"
+   ],
+   [
+    "Marine Biologist",
+    "Science"
+   ],
+   [
+    "Lab Technician",
+    "Science"
+   ],
+   [
+    "Meteorologist",
+    "Science"
+   ],
+   [
+    "Geologist",
+    "Science"
+   ],
+   [
+    "Archivist",
+    "Science"
+   ],
+   [
+    "Warehouse Manager",
+    "Logistics"
+   ],
+   [
+    "Truck Driver",
+    "Logistics"
+   ],
+   [
+    "Dispatcher",
+    "Logistics"
+   ],
+   [
+    "Postal Worker",
+    "Logistics"
+   ],
+   [
+    "Retail Manager",
+    "Retail"
+   ],
+   [
+    "Bookstore Owner",
+    "Retail"
+   ],
+   [
+    "Antique Dealer",
+    "Retail"
+   ],
+   [
+    "Hardware Store Clerk",
+    "Retail"
+   ],
+   [
+    "Hotel Concierge",
+    "Hospitality"
+   ],
+   [
+    "Travel Agent",
+    "Hospitality"
+   ],
+   [
+    "Tour Guide",
+    "Hospitality"
+   ],
+   [
+    "Event Planner",
+    "Hospitality"
+   ],
+   [
+    "Firefighter",
+    "Public Service"
+   ],
+   [
+    "City Planner",
+    "Public Service"
+   ],
+   [
+    "Bus Driver",
+    "Public Service"
+   ],
+   [
+    "Court Reporter",
+    "Public Service"
+   ],
+   [
+    "Journalist",
+    "Media"
+   ],
+   [
+    "Copy Editor",
+    "Media"
+   ],
+   [
+    "Radio Host",
+    "Media"
+   ],
+   [
+    "Podcast Producer",
+    "Media"
+   ],
+   [
+    "Yoga Instructor",
+    "Fitness"
+   ],
+   [
+    "Personal Trainer",
+    "Fitness"
+   ],
+   [
+    "Swim Coach",
+    "Fitness"
+   ],
+   [
+    "Massage Therapist",
+    "Fitness"
+   ],
+   [
+    "Tailor",
+    "Craft"
+   ],
+   [
+    "Cobbler",
+    "Craft"
+   ],
+   [
+    "Watchmaker",
+    "Craft"
+   ],
+   [
+    "Upholsterer",
+    "Craft"
+   ],
+   [
+    "Real Estate Agent",
+    "Real Estate"
+   ],
+   [
+    "Property Manager",
+    "Real Estate"
+   ],
+   [
+    "Home Inspector",
+    "Real Estate"
+   ],
+   [
+    "Museum Curator",
+    "Culture"
+   ],
+   [
+    "Art Teacher",
+    "Culture"
+   ],
+   [
+    "Theater Stage Manager",
+    "Culture"
+   ],
+   [
+    "Dance Instructor",
+    "Culture"
+   ]
+  ],
+  "states": [
+   [
+    "Alabama",
+    "Birmingham",
+    "Huntsville",
+    "Mobile"
+   ],
+   [
+    "Arizona",
+    "Phoenix",
+    "Tucson",
+    "Flagstaff"
+   ],
+   [
+    "California",
+    "Sacramento",
+    "Fresno",
+    "San Diego"
+   ],
+   [
+    "Colorado",
+    "Denver",
+    "Boulder",
+    "Fort Collins"
+   ],
+   [
+    "Connecticut",
+    "Hartford",
+    "New Haven",
+    "Stamford"
+   ],
+   [
+    "Florida",
+    "Orlando",
+    "Tampa",
+    "Jacksonville"
+   ],
+   [
+    "Georgia",
+    "Atlanta",
+    "Savannah",
+    "Athens"
+   ],
+   [
+    "Idaho",
+    "Boise",
+    "Coeur d'Alene",
+    "Twin Falls"
+   ],
+   [
+    "Illinois",
+    "Chicago",
+    "Springfield",
+    "Peoria"
+   ],
+   [
+    "Indiana",
+    "Indianapolis",
+    "Fort Wayne",
+    "Bloomington"
+   ],
+   [
+    "Iowa",
+    "Des Moines",
+    "Cedar Rapids",
+    "Iowa City"
+   ],
+   [
+    "Kansas",
+    "Wichita",
+    "Topeka",
+    "Lawrence"
+   ],
+   [
+    "Kentucky",
+    "Louisville",
+    "Lexington",
+    "Bowling Green"
+   ],
+   [
+    "Louisiana",
+    "Baton Rouge",
+    "Lafayette",
+    "Shreveport"
+   ],
+   [
+    "Maine",
+    "Portland",
+    "Bangor",
+    "Augusta"
+   ],
+   [
+    "Maryland",
+    "Baltimore",
+    "Annapolis",
+    "Frederick"
+   ],
+   [
+    "Massachusetts",
+    "Worcester",
+    "Springfield",
+    "Lowell"
+   ],
+   [
+    "Michigan",
+    "Grand Rapids",
+    "Ann Arbor",
+    "Lansing"
+   ],
+   [
+    "Minnesota",
+    "Minneapolis",
+    "Duluth",
+    "Rochester"
+   ],
+   [
+    "Missouri",
+    "Kansas City",
+    "St. Louis",
+    "Columbia"
+   ],
+   [
+    "Montana",
+    "Billings",
+    "Missoula",
+    "Bozeman"
+   ],
+   [
+    "Nebraska",
+    "Omaha",
+    "Lincoln",
+    "Kearney"
+   ],
+   [
+    "Nevada",
+    "Reno",
+    "Henderson",
+    "Carson City"
+   ],
+   [
+    "New Hampshire",
+    "Manchester",
+    "Concord",
+    "Nashua"
+   ],
+   [
+    "New Jersey",
+    "Newark",
+    "Trenton",
+    "Princeton"
+   ],
+   [
+    "New Mexico",
+    "Albuquerque",
+    "Santa Fe",
+    "Las Cruces"
+   ],
+   [
+    "New York",
+    "Buffalo",
+    "Rochester",
+    "Albany"
+   ],
+   [
+    "North Carolina",
+    "Charlotte",
+    "Raleigh",
+    "Asheville"
+   ],
+   [
+    "Ohio",
+    "Columbus",
+    "Cleveland",
+    "Cincinnati"
+   ],
+   [
+    "Oklahoma",
+    "Oklahoma City",
+    "Tulsa",
+    "Norman"
+   ],
+   [
+    "Oregon",
+    "Portland",
+    "Eugene",
+    "Bend"
+   ],
+   [
+    "Pennsylvania",
+    "Pittsburgh",
+    "Harrisburg",
+    "Erie"
+   ],
+   [
+    "South Carolina",
+    "Charleston",
+    "Columbia",
+    "Greenville"
+   ],
+   [
+    "Tennessee",
+    "Nashville",
+    "Memphis",
+    "Knoxville"
+   ],
+   [
+    "Texas",
+    "Austin",
+    "San Antonio",
+    "Fort Worth"
+   ],
+   [
+    "Utah",
+    "Salt Lake City",
+    "Provo",
+    "Ogden"
+   ],
+   [
+    "Vermont",
+    "Burlington",
+    "Montpelier",
+    "Stowe"
+   ],
+   [
+    "Virginia",
+    "Richmond",
+    "Norfolk",
+    "Charlottesville"
+   ],
+   [
+    "Washington",
+    "Spokane",
+    "Tacoma",
+    "Olympia"
+   ],
+   [
+    "Wisconsin",
+    "Milwaukee",
+    "Madison",
+    "Green Bay"
+   ]
+  ],
+  "eyeColors": [
+   "Brown",
+   "Dark Brown",
+   "Hazel",
+   "Green",
+   "Blue",
+   "Gray",
+   "Amber"
+  ],
+  "hairColors": [
+   "Black",
+   "Dark Brown",
+   "Brown",
+   "Light Brown",
+   "Blonde",
+   "Auburn",
+   "Red",
+   "Gray",
+   "Salt & Pepper"
+  ],
+  "bloodTypes": [
+   "O+",
+   "O-",
+   "A+",
+   "A-",
+   "B+",
+   "B-",
+   "AB+",
+   "AB-"
+  ],
+  "foods": [
+   "Lasagna",
+   "Tacos",
+   "Pad Thai",
+   "Grilled Salmon",
+   "BBQ Ribs",
+   "Margherita Pizza",
+   "Pho",
+   "Chicken Parmesan",
+   "Gumbo",
+   "Bibimbap",
+   "Falafel Wrap",
+   "Shepherd's Pie",
+   "Jambalaya",
+   "Ramen",
+   "Enchiladas",
+   "Pot Roast",
+   "Fish & Chips",
+   "Butter Chicken",
+   "Pierogi",
+   "Clam Chowder",
+   "Fried Rice",
+   "Gnocchi",
+   "Pulled Pork Sandwich",
+   "Stuffed Peppers",
+   "Chili"
+  ],
+  "drinks": [
+   "Iced Tea",
+   "Lemonade",
+   "Cold Brew Coffee",
+   "Sparkling Water",
+   "Hot Chocolate",
+   "Chai Latte",
+   "Root Beer",
+   "Fresh Orange Juice",
+   "Green Tea",
+   "Arnold Palmer",
+   "Ginger Ale",
+   "Horchata",
+   "Cream Soda",
+   "Cucumber Water",
+   "Matcha Latte"
+  ],
+  "desserts": [
+   "Tiramisu",
+   "Key Lime Pie",
+   "Brownies",
+   "Crème Brûlée",
+   "Apple Pie",
+   "Cheesecake",
+   "Baklava",
+   "Peach Cobbler",
+   "Churros",
+   "Carrot Cake",
+   "Banana Pudding",
+   "Lemon Bars",
+   "Ice Cream Sundae",
+   "Bread Pudding",
+   "Macarons"
+  ],
+  "restaurantTypes": [
+   "Cozy Diner",
+   "Family-Style Italian",
+   "Taqueria",
+   "Sushi Bar",
+   "BBQ Joint",
+   "Farm-to-Table Bistro",
+   "Old-School Steakhouse",
+   "Noodle House",
+   "Neighborhood Pizzeria",
+   "Seafood Shack",
+   "Vegetarian Café",
+   "Southern Kitchen"
+  ],
+  "snacks": [
+   "Trail Mix",
+   "Kettle Chips",
+   "String Cheese",
+   "Popcorn",
+   "Pretzels",
+   "Apple Slices & Peanut Butter",
+   "Hummus & Pita",
+   "Beef Jerky",
+   "Granola Bar",
+   "Mixed Nuts",
+   "Rice Cakes",
+   "Dark Chocolate"
+  ],
+  "colors": [
+   "Forest Green",
+   "Navy Blue",
+   "Burgundy",
+   "Mustard Yellow",
+   "Teal",
+   "Charcoal",
+   "Lavender",
+   "Rust Orange",
+   "Sage",
+   "Plum",
+   "Slate Blue",
+   "Coral",
+   "Olive",
+   "Cobalt",
+   "Dusty Rose"
+  ],
+  "animals": [
+   "Dog",
+   "Cat",
+   "Owl",
+   "Fox",
+   "Otter",
+   "Elephant",
+   "Red Panda",
+   "Horse",
+   "Dolphin",
+   "Hawk",
+   "Turtle",
+   "Rabbit",
+   "Wolf",
+   "Penguin",
+   "Bear",
+   "Hummingbird",
+   "Manatee",
+   "Raccoon"
+  ],
+  "weathers": [
+   "Crisp autumn mornings",
+   "Warm summer evenings",
+   "Gentle rain",
+   "First snowfall",
+   "Sunny with a breeze",
+   "Foggy mornings",
+   "Thunderstorms from indoors",
+   "Cool spring afternoons"
+  ],
+  "holidays": [
+   "Thanksgiving",
+   "Fourth of July",
+   "New Year's Eve",
+   "Halloween",
+   "Labor Day weekend",
+   "Memorial Day",
+   "Valentine's Day",
+   "St. Patrick's Day"
+  ],
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Autumn",
+   "Winter"
+  ],
+  "hobbies": [
+   "Woodworking",
+   "Gardening",
+   "Baking bread",
+   "Birdwatching",
+   "Home brewing",
+   "Quilting",
+   "Model building",
+   "Vinyl collecting",
+   "Astronomy",
+   "Genealogy",
+   "Calligraphy",
+   "Beekeeping",
+   "Fossil hunting",
+   "Soap making",
+   "Metal detecting",
+   "Bonsai",
+   "Leathercraft",
+   "Puzzle solving",
+   "Kite flying",
+   "Candle making"
+  ],
+  "outdoorActivities": [
+   "Hiking",
+   "Kayaking",
+   "Fishing",
+   "Trail running",
+   "Rock climbing",
+   "Cycling",
+   "Camping",
+   "Stargazing",
+   "Paddleboarding",
+   "Snowshoeing",
+   "Geocaching",
+   "Disc golf"
+  ],
+  "indoorActivities": [
+   "Reading",
+   "Cooking new recipes",
+   "Board games",
+   "Painting",
+   "Journaling",
+   "Playing piano",
+   "Knitting",
+   "Home theater nights",
+   "Baking",
+   "Chess",
+   "Yoga",
+   "Building puzzles"
+  ],
+  "boardGames": [
+   "Chess",
+   "Scrabble",
+   "Catan",
+   "Ticket to Ride",
+   "Backgammon",
+   "Carcassonne",
+   "Codenames",
+   "Azul",
+   "Dominoes",
+   "Wingspan",
+   "Cribbage",
+   "Pandemic"
+  ],
+  "videoGameGenres": [
+   "Puzzle",
+   "Strategy",
+   "Simulation",
+   "Adventure",
+   "Racing",
+   "Platformer",
+   "City Builder",
+   "RPG",
+   "Rhythm",
+   "Sandbox"
+  ],
+  "bookGenres": [
+   "Mystery",
+   "Historical Fiction",
+   "Biography",
+   "Science Fiction",
+   "Fantasy",
+   "True Crime",
+   "Poetry",
+   "Travel Writing",
+   "Cozy Mystery",
+   "Nature Writing"
+  ],
+  "movieGenres": [
+   "Classic Westerns",
+   "Film Noir",
+   "Romantic Comedy",
+   "Documentary",
+   "Thriller",
+   "Animated Films",
+   "Courtroom Drama",
+   "Adventure",
+   "Heist Films",
+   "Slow-Burn Drama"
+  ],
+  "tvGenres": [
+   "Cooking Competitions",
+   "Nature Documentaries",
+   "Detective Series",
+   "Home Renovation",
+   "Sitcoms",
+   "Period Dramas",
+   "Game Shows",
+   "Anthology Series"
+  ],
+  "musicGenres": [
+   "Classic Rock",
+   "Jazz",
+   "Bluegrass",
+   "Motown",
+   "Folk",
+   "Blues",
+   "Big Band",
+   "Soul",
+   "Country",
+   "Classical",
+   "Reggae",
+   "Indie Folk"
+  ],
+  "vacations": [
+   "A cabin by a quiet lake",
+   "A national park road trip",
+   "A beach week on the Gulf Coast",
+   "A historic small-town getaway",
+   "A mountain lodge in autumn",
+   "A coastal lighthouse tour",
+   "A desert stargazing trip",
+   "A river cruise",
+   "A ski weekend",
+   "A hot springs retreat"
+  ],
+  "dreamVacations": [
+   "Seeing the northern lights in Alaska",
+   "Walking the Camino de Santiago",
+   "A month in the Scottish Highlands",
+   "Island hopping in Greece",
+   "A safari in Kenya",
+   "The Trans-Siberian Railway",
+   "Cherry blossom season in Japan",
+   "Patagonia by backpack",
+   "The fjords of Norway",
+   "New Zealand's South Island"
+  ],
+  "bucketList": [
+   "Learn to sail",
+   "Write a novel",
+   "See a total solar eclipse",
+   "Run a half marathon",
+   "Build a canoe by hand",
+   "Learn a second language",
+   "Grow a prize-winning tomato",
+   "Sleep under the stars in the desert",
+   "Take a cross-country train",
+   "Learn to blacksmith",
+   "Perform at an open mic",
+   "Restore an old car",
+   "Hike a 14er",
+   "Master sourdough",
+   "Visit all fifty states"
+  ],
+  "petPreferences": [
+   "Dog person",
+   "Cat person",
+   "Both dogs and cats",
+   "Fish and quiet aquariums",
+   "Birds",
+   "No pets, loves visiting others'",
+   "Reptiles",
+   "Small animals like rabbits"
+  ],
+  "coffeeTea": [
+   "Coffee, black",
+   "Coffee with cream",
+   "Tea, always",
+   "Both, depends on the day",
+   "Decaf after noon",
+   "Espresso enthusiast"
+  ],
+  "morningNight": [
+   "Early morning person",
+   "Night owl",
+   "Somewhere in between",
+   "Depends on the season"
+  ],
+  "learningStyles": [
+   "Hands-on learner",
+   "Visual learner",
+   "Learns by reading",
+   "Learns by teaching others",
+   "Learns by listening"
+  ],
+  "introExtro": [
+   "Introvert",
+   "Extrovert",
+   "Ambivert",
+   "Introvert with extrovert moments",
+   "Extrovert who needs quiet Sundays"
+  ],
+  "scaleWords": [
+   "Low",
+   "Below average",
+   "Moderate",
+   "Above average",
+   "High",
+   "Very high"
+  ],
+  "stressResponses": [
+   "Goes for a long walk",
+   "Cleans the whole house",
+   "Calls an old friend",
+   "Makes lists until it feels manageable",
+   "Cooks something complicated",
+   "Sleeps on it",
+   "Works with their hands",
+   "Puts on loud music"
+  ],
+  "commStyles": [
+   "Direct and brief",
+   "Warm and chatty",
+   "Thoughtful, chooses words carefully",
+   "Storyteller",
+   "Listener first, talker second",
+   "Dry and understated"
+  ],
+  "humorStyles": [
+   "Dry wit",
+   "Dad jokes",
+   "Observational",
+   "Self-deprecating",
+   "Puns, unapologetically",
+   "Deadpan",
+   "Slapstick appreciator"
+  ],
+  "loveLanguages": [
+   "Quality time",
+   "Acts of service",
+   "Words of affirmation",
+   "Gifts",
+   "Physical affection"
+  ],
+  "moods": [
+   "Content",
+   "Optimistic",
+   "Reflective",
+   "Energized",
+   "Calm",
+   "Curious",
+   "Nostalgic",
+   "Determined",
+   "Playful",
+   "Peaceful",
+   "Focused",
+   "Cheerful",
+   "Wistful",
+   "Adventurous",
+   "Grounded"
+  ],
+  "emotions": [
+   "Quiet gratitude",
+   "Gentle excitement",
+   "Steady confidence",
+   "Mild restlessness",
+   "Warm nostalgia",
+   "Fresh inspiration",
+   "Easy contentment",
+   "Hopeful anticipation"
+  ],
+  "motivations": [
+   "Finishing a long-running project",
+   "Making someone's day better",
+   "Learning one new thing",
+   "Getting outside before sunset",
+   "Crossing three things off the list",
+   "Calling family this week",
+   "Saving for the next trip",
+   "Keeping a good streak alive"
+  ],
+  "obstacles": [
+   "A leaky faucet that won't quit",
+   "Too many library books, not enough time",
+   "A garden bed that needs weeding",
+   "An inbox that got away from them",
+   "A stubborn crossword clue",
+   "Deciding what's for dinner",
+   "A closet that needs reorganizing",
+   "A squeaky door hinge"
+  ],
+  "quotes": [
+   "The best time to plant a tree was twenty years ago. The second best time is now.",
+   "Little by little, one travels far.",
+   "A ship in harbor is safe, but that is not what ships are built for.",
+   "Do what you can, with what you have, where you are.",
+   "The days are long, but the years are short.",
+   "Every path has its puddle.",
+   "Slow is smooth, and smooth is fast.",
+   "Well begun is half done.",
+   "Fall seven times, stand up eight.",
+   "Comparison is the thief of joy.",
+   "Make hay while the sun shines.",
+   "A change is as good as a rest.",
+   "The obstacle is the way.",
+   "What we learn with pleasure we never forget.",
+   "Measure twice, cut once."
+  ],
+  "activities": [
+   "Trying a new recipe from a borrowed cookbook",
+   "Reorganizing the garage, finally",
+   "Walking the long way to the coffee shop",
+   "Writing an actual paper letter",
+   "Repotting the houseplants",
+   "Learning three chords on the guitar",
+   "Photographing the neighborhood at golden hour",
+   "Visiting the farmers market early",
+   "Fixing that one wobbly chair",
+   "Starting a 1,000-piece puzzle"
+  ],
+  "conversationStarters": [
+   "What's the best meal you've had this year?",
+   "If you could master any skill overnight, what would it be?",
+   "What's a small thing that always makes your day?",
+   "What's the most interesting place you've ever gotten lost?",
+   "Coffee or tea — and how do you take it?",
+   "What hobby would you pick up if time were no object?",
+   "What's a book or show you recommend to everyone?",
+   "What's your ideal Saturday morning?"
+  ],
+  "vacationRecs": [
+   "A slow weekend in a walkable historic district",
+   "Two nights at a lakeside cabin with a good book",
+   "A day trip to the nearest botanical garden",
+   "A scenic-railway ride with a picnic",
+   "An off-season beach town wander",
+   "A state park with a waterfall trail"
+  ],
+  "spendToday": [
+   "puttering in the garden and losing track of time",
+   "at the library, leaving with more books than planned",
+   "trying a new trail and photographing everything",
+   "batch-cooking for the week with music on",
+   "browsing a flea market for one perfect find",
+   "fixing something small and feeling great about it",
+   "planning the next trip with maps spread on the table",
+   "people-watching from a good café window seat"
+  ],
+  "emojis": [
+   "🌿",
+   "📚",
+   "☕",
+   "🎣",
+   "🧭",
+   "🔧",
+   "🎨",
+   "🌦️",
+   "🦉",
+   "🚴",
+   "🏕️",
+   "🎲",
+   "🍞",
+   "🌻",
+   "📻",
+   "🧩",
+   "🗺️",
+   "🎸",
+   "🔭",
+   "🍂"
+  ],
+  "strengths": [
+   "Patient under pressure",
+   "Great listener",
+   "Reliable to a fault",
+   "Quick learner",
+   "Steady hands",
+   "Good with names",
+   "Natural organizer",
+   "Calm in a crisis",
+   "Generous with time",
+   "Resourceful fixer",
+   "Honest, kindly",
+   "Strong follow-through",
+   "Curious about everything",
+   "Good judge of character",
+   "Finds the practical path"
+  ],
+  "weaknesses": [
+   "Overcommits to projects",
+   "Terrible at small talk before coffee",
+   "Keeps too many browser tabs open, mentally",
+   "Procrastinates on paperwork",
+   "Can't leave a hardware store empty-handed",
+   "Stubborn about doing things the hard way",
+   "Loses track of time when focused",
+   "Says yes too often",
+   "Hoards useful scraps",
+   "Second-guesses finished work",
+   "Impatient with slow walkers",
+   "Forgets to take breaks",
+   "Over-plans vacations",
+   "Under-plans groceries",
+   "Sentimental about old tools"
+  ],
+  "goals": [
+   "Finish the workshop shelf project",
+   "Read twenty books this year",
+   "Visit two new state parks",
+   "Learn basic bread baking",
+   "Save for a canoe",
+   "Host a proper dinner party",
+   "Keep the garden alive through August",
+   "Write to an old friend monthly",
+   "Take a photography class",
+   "Do one repair per weekend",
+   "Learn to identify ten local birds",
+   "Try one new recipe a week",
+   "Walk 500 miles this year",
+   "Digitize the family photos",
+   "Build a birdhouse that birds actually use"
+  ],
+  "fears": [
+   "Public speaking without notes",
+   "Deep water at night",
+   "Losing the family recipes",
+   "Karaoke",
+   "Wasps in the shed",
+   "Forgetting a good idea before writing it down",
+   "Small talk at big parties",
+   "Flat tires on road trips",
+   "Power outages mid-project",
+   "Being late to things that matter"
+  ],
+  "palettes": [
+   [
+    "#3E5C4B",
+    "#D9A441",
+    "#F0EBDD",
+    "#22303A"
+   ],
+   [
+    "#54446B",
+    "#C98A5B",
+    "#EFE6DA",
+    "#2B2438"
+   ],
+   [
+    "#2F5D62",
+    "#E0A458",
+    "#F4EFE6",
+    "#1E3231"
+   ],
+   [
+    "#7A4A3A",
+    "#A9C0A6",
+    "#F2ECE3",
+    "#3A2E28"
+   ],
+   [
+    "#41547A",
+    "#C9A24B",
+    "#EDEAE2",
+    "#232C3F"
+   ],
+   [
+    "#5C6B3E",
+    "#D97B5B",
+    "#F1EDE1",
+    "#2E3524"
+   ],
+   [
+    "#6B3E52",
+    "#8FAE9C",
+    "#F0E9E4",
+    "#35202B"
+   ],
+   [
+    "#3A6073",
+    "#D9B15C",
+    "#EFEDE6",
+    "#20333D"
+   ]
+  ],
+  "genericPlaces": [
+   "Local history museum",
+   "Aquarium",
+   "Independent coffee shop",
+   "Photography walk downtown",
+   "Kayak rental on the nearest river",
+   "Picnic in the biggest park",
+   "Used bookstore crawl",
+   "Botanical garden",
+   "Retro arcade",
+   "Mini golf",
+   "Nearby campground",
+   "Fishing pier",
+   "Live music at a small venue",
+   "Art festival or gallery night",
+   "Farmers market",
+   "Walking trail loop",
+   "Matinee at the movie theater",
+   "Escape room",
+   "Bowling alley",
+   "Scenic overlook drive",
+   "Antique mall",
+   "Nature center",
+   "Community theater show",
+   "Food truck park"
+  ]
+ }
+}
